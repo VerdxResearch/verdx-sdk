@@ -1,0 +1,25 @@
+# Build output. Published from npm, never committed.
+dist/
+
+# Dependencies. Matched without a trailing slash so a symlinked tree is ignored too.
+node_modules
+.pnpm-store/
+
+# Test and tooling caches
+coverage/
+.vitest/
+*.tsbuildinfo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local environment. Nothing here belongs in the repository.
+.env
+.env.*
+!.env.example
