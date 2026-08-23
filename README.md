@@ -3,6 +3,8 @@
 <p align="center">
   <a href="https://github.com/VerdxResearch/verdx-sdk/blob/main/LICENSE">
     <img src="https://img.shields.io/badge/license-MIT-B3261E?style=flat-square" alt="MIT license"></a>
+  <a href="https://github.com/VerdxResearch/verdx-sdk/blob/main/src/evidence.ts">
+    <img src="https://img.shields.io/badge/evidence-structured_envelope-B3261E?style=flat-square" alt="Structured evidence envelope"></a>
   <a href="https://www.typescriptlang.org/">
     <img src="https://img.shields.io/badge/typescript-5.7-16171A?style=flat-square&logo=typescript&logoColor=EDEDEF" alt="TypeScript 5.7"></a>
   <a href="https://nodejs.org/">
@@ -19,6 +21,8 @@
     <img src="https://img.shields.io/badge/anchor_IDL-0.31.1-16171A?style=flat-square" alt="Anchor IDL 0.31.1"></a>
   <a href="https://verdx.dev">
     <img src="https://img.shields.io/badge/site-verdx.dev-B3261E?style=flat-square" alt="verdx.dev"></a>
+  <a href="https://x.com/VerdxResearch">
+    <img src="https://img.shields.io/badge/X-%40VerdxResearch-16171A?style=flat-square&logo=x&logoColor=EDEDEF" alt="X"></a>
   <a href="https://github.com/VerdxResearch/verdx-bench">
     <img src="https://img.shields.io/badge/bench-verdx--bench-16171A?style=flat-square&logo=github&logoColor=EDEDEF" alt="verdx-bench"></a>
   <a href="https://github.com/VerdxResearch/verdx-cli">
