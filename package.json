@@ -1,0 +1,65 @@
+{
+  "name": "@verdx/sdk",
+  "version": "0.1.0",
+  "private": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "One call routes a dispute to the VERDX bench and returns the sealed ruling. Read paths need no wallet.",
+  "keywords": [
+    "verdx",
+    "solana",
+    "arbitration",
+    "dispute-resolution",
+    "escrow",
+    "bounty",
+    "oracle"
+  ],
+  "homepage": "https://verdx.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VerdxResearch/verdx-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/VerdxResearch/verdx-sdk/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/esm/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js"
+    },
+    "./chain": {
+      "types": "./dist/esm/chain/index.d.ts",
+      "import": "./dist/esm/chain/index.js",
+      "require": "./dist/cjs/chain/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepare": "node scripts/build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.2.4"
+  }
+}
