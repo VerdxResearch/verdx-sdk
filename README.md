@@ -23,7 +23,7 @@
     <img src="https://img.shields.io/badge/bench-verdx--bench-16171A?style=flat-square&logo=github&logoColor=EDEDEF" alt="verdx-bench"></a>
   <a href="https://github.com/VerdxResearch/verdx-cli">
     <img src="https://img.shields.io/badge/cli-verdx--cli-16171A?style=flat-square&logo=github&logoColor=EDEDEF" alt="verdx-cli"></a>
-  <a href="https://github.com/VerdxResearch/verdx-sdk/stargazers">
+  <a href="https://github.com/VerdxResearch/verdx-sdk">
     <img src="https://img.shields.io/github/stars/VerdxResearch/verdx-sdk?style=flat-square&color=16171A&labelColor=16171A" alt="Stars"></a>
   <a href="https://github.com/VerdxResearch/verdx-sdk/issues">
     <img src="https://img.shields.io/github/issues/VerdxResearch/verdx-sdk?style=flat-square&color=16171A&labelColor=16171A" alt="Issues"></a>
